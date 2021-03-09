@@ -58,7 +58,7 @@ dokku redis:link dtb dtb
 Go to file [.github/workflows/dokku.yml](https://github.com/ohld/django-telegram-bot/blob/main/.github/workflows/dokku.yml):
 
 1. Enter your host name (address of your server), 
-2. Eeployed dokku app name (in our case this is `dtb`),
+2. Deployed dokku app name (in our case this is `dtb`),
 3. Set `SSH_PRIVATE_KEY` secret variable via GitHub repo settings. This private key should have the **root ssh access** to your server.
 
 This will trigger Dokku's zero-downtime deployment. You would probably need to fork this repo to change file. 
