@@ -1,6 +1,6 @@
 ## Local Testing
 
-If you want jus to run all the things locally, you can use Docker-compose which will start all containers for you. This approach is similar to [Production deployment using Dokku](https://github.com/ohld/django-telegram-bot/wiki/Production-Deployment-using-Dokku) but not recommended for production.
+If you want just to run all the things locally, you can use Docker-compose which will start all containers for you. This approach is similar to [Production deployment using Dokku](https://github.com/ohld/django-telegram-bot/wiki/Production-Deployment-using-Dokku) but not recommended for production.
 
 ### Create .env file
 
