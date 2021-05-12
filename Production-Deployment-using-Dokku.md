@@ -78,7 +78,7 @@ For Telegram bot API webhook usage you'll need a **https** which can be setup us
 ``` bash
 dokku domains:add dtb <YOURDOMAIN.COM>
 dokku config:set --global DOKKU_LETSENCRYPT_EMAIL=<YOUR@EMAIL.COM>
-dokku letsencrypt dtb
+dokku letsencrypt:enable dtb
 ```
 
 ### Setup Telegram Bot API webhook URL
