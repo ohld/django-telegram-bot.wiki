@@ -7,13 +7,9 @@ If you want just to run all the things locally, you can use Docker-compose which
 Specify important environment variables in `.env` which should be located in root directory of repo (make sure to fork our repo and don't publish your tokens to public).
 
 ``` bash
+DJANGO_DEBUG=True
 TELEGRAM_TOKEN=<YOUR TELEGRAM TOKEN>
-
-#DB
-DB_USER=postgres
-DB_USER_PASSWORD=postgres
-DB_NAME=postgres
-DATABASE_URL=postgres://${DB_USER}:${DB_USER_PASSWORD}@db:5432/${DB_NAME}
+DATABASE_URL=postgres://postgres:postgres@db:5432/postgres
 ```
 
 ### Docker-compose
