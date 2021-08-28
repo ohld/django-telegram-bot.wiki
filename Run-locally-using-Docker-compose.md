@@ -30,14 +30,20 @@ It should look similar to this:
 
 Try visit <a href="http://0.0.0.0:8000/tgadmin">Django-admin panel</a>.
 
-### Enter django shell if you are using docker
+### Enter django shell:
 
 ``` bash
-docker exec -it django bash
+docker exec -it dtb_django bash
 ```
 
 ### Create superuser for Django admin panel
 
 ``` bash
 python manage.py createsuperuser
+```
+
+### To see logs of the container:
+
+``` bash
+docker logs -f dtb_django
 ```
