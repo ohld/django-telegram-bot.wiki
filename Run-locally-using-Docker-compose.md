@@ -2,15 +2,12 @@
 
 If you want just to run all the things locally, you can use Docker-compose which will start all containers for you. This approach is similar to [Production deployment using Dokku](https://github.com/ohld/django-telegram-bot/wiki/Production-Deployment-using-Dokku) but not recommended for production.
 
-### Create .env file
-
-Specify important environment variables in `.env` which should be located in root directory of repo (make sure to fork our repo and don't publish your tokens to public).
-
-``` bash
-DJANGO_DEBUG=True
-TELEGRAM_TOKEN=<YOUR TELEGRAM TOKEN>
-DATABASE_URL=postgres://postgres:postgres@db:5432/postgres
+### Create .env file. 
+You can switch to PostgreSQL just by uncommenting it's `DATABASE_URL` and commenting SQLite variable.
+```bash
+cp .env_example .env
 ```
+
 
 ### Docker-compose
 
